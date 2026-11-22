@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+*.log
+
+# This repository is public. Keep real client engagements out of git.
+engagements/*
+!engagements/README.md
+!engagements/example-synthetic/
+!engagements/example-synthetic/**

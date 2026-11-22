@@ -1,0 +1,37 @@
+{
+  "schema_version": "1",
+  "engagement_id": "example-harbour-lane",
+  "synthetic": true,
+  "organisation": "Harbour Lane Clinic",
+  "sector": "Independent clinic",
+  "operating_context": "Synthetic example set in the Republic of Ireland. Currency EUR. Not a real organisation.",
+  "workflow": "Reply to new appointment enquiries",
+  "desired_outcome": "Prepare one draft reply for the clinic principal to approve. Do not send it.",
+  "current_process": "Synthetic: the reception lead reads a shared inbox and types a reply when there is time.",
+  "people": {
+    "business_owner": "Clinic principal",
+    "workflow_operator": "Reception lead",
+    "final_approver": "Clinic principal"
+  },
+  "existing_systems": ["Shared email inbox"],
+  "data_sensitivity": "Names and contact details, and the reason for the appointment. Special-category health information is out of scope.",
+  "workload": "Unknown",
+  "baseline": "Unknown",
+  "budget": "Unknown",
+  "timeline": "Unknown",
+  "human_approvals": ["Sending any message to a patient or referrer"],
+  "constraints": ["Do not add a new booking system in the first workflow."],
+  "jurisdiction": "Ireland",
+  "policies": "Unknown",
+  "service_pathway": "opportunity_audit",
+  "delivery_depth": "blueprint",
+  "implementation_authorised": false,
+  "unknowns": ["Weekly enquiry volume", "Current reply time", "Budget", "Organisational policies"],
+  "evidence": [
+    {
+      "claim": "Appointment enquiries arrive by email and telephone.",
+      "label": "Assumed",
+      "source": "Synthetic example, not a client record."
+    }
+  ]
+}

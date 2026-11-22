@@ -1,0 +1,3 @@
+[submodule "integrations/unslop"]
+	path = integrations/unslop
+	url = https://github.com/heydamir/unslop.git

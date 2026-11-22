@@ -1,0 +1,27 @@
+# Source register
+
+Review date for the public pages below: 22 November 2026, Europe/Dublin.
+
+| Claim | Label | Source |
+| --- | --- | --- |
+| Westbound’s public site offers nationwide AI automation across the UK, USA and Australia. | Verified | https://westboundaiireland.com |
+| The homepage uses the lines “Reduce busy work. Move faster. Keep control.” and “Built for ownership.” | Verified | https://westboundaiireland.com |
+| Pathways named on the site are Opportunity Audit, Quick-Win Build and Managed AI Ops. A Quick-Win is described as live in about two weeks where scope and dependencies allow. | Verified | https://westboundaiireland.com |
+| The site says Westbound provides practical implementation support, not legal advice or a certification of regulatory compliance. | Verified | https://westboundaiireland.com |
+| The privacy notice is marked as a draft, updated 12 October 2026. It says business identity, privacy contact, retention and supplier arrangements need confirmation. It says enquiries are stored using Lovable Cloud. | Verified | https://westboundaiireland.com/privacy |
+| The public site stylesheet uses Manrope and the colour tokens recorded in `workspace/index.html`. | Verified | https://westboundaiireland.com/assets/styles-Dv8o7PI1.css |
+| The supplied operating brief for this desk sets Irish businesses, GDPR and an EU context, with British English as the house language rather than a UK jurisdiction. | Client-provided | Brief supplied for this workspace. Not a page on the public site. |
+| Preferred model identifier in that brief: `gemini-4-neon`. | Client-provided | Same brief. Availability was not verified. |
+| The cloud run that built this workspace reported `originalModelName` as `grok-4.7`. | Verified | Cursor run metadata read on 22 November 2026. This does not prove which model will answer a later session. |
+| unslop is a public design skill by Damir Sokolovsky, licensed CC BY 4.0, pinned at commit `620163eedb3529d9cd23a3994ed8d287d06f760d`. | Verified | https://github.com/heydamir/unslop |
+| That commit is dated 15 November 2026, 00:55 Europe/Dublin, converted from 05:55 at offset +05:00. | Verified | Git commit timestamp on the pinned revision. |
+
+## Do not treat as evidence
+
+- The synthetic Harbour Lane Clinic engagement.
+- Any client name, person, volume, duration or saving that is not linked from an engagement file with a source.
+- A model’s description of its own confidence.
+
+## Conflict that changes the work
+
+The supplied brief and the public website do not describe the same market. See [jurisdiction.md](jurisdiction.md). Until Westbound resolves it, public copy follows the website and this desk must show both sources.

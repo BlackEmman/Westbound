@@ -1,0 +1,13 @@
+{
+  "name": "westbound-architect-workspace",
+  "private": true,
+  "description": "Operating workspace for the Westbound AI Ireland lead systems architect.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "validate": "node tools/validate-engagement.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
