@@ -15,6 +15,8 @@ Review date for the public pages below: 22 November 2026, Europe/Dublin.
 | The cloud run that built this workspace reported `originalModelName` as `grok-4.7`. | Verified | Cursor run metadata read on 22 November 2026. This does not prove which model will answer a later session. |
 | unslop is a public design skill by Damir Sokolovsky, licensed CC BY 4.0, pinned at commit `620163eedb3529d9cd23a3994ed8d287d06f760d`. | Verified | https://github.com/heydamir/unslop |
 | That commit is dated 15 November 2026, 00:55 Europe/Dublin, converted from 05:55 at offset +05:00. | Verified | Git commit timestamp on the pinned revision. |
+| `motion-ai` 14.2.0 is the current npm release. Its installer copies a Motion skill and can configure hosted MCP servers. The package licence is MIT. Author: Matt Perry. | Verified | https://www.npmjs.com/package/motion-ai and https://github.com/motiondivision/ai-kit, reviewed 23 November 2026 |
+| In this repository the installer was run for Cursor at project scope. `.cursor/mcp.json` contains `https://mcp.motion.dev` and `https://mcp.motion.dev/plus`, with no key. Motion+ was not signed in, and neither server was called. | Verified | Local install log and `.cursor/mcp.json` on 23 November 2026 |
 
 ## Do not treat as evidence
 

@@ -1,0 +1,17 @@
+{
+  "package": "motion-ai",
+  "version": "14.2.0",
+  "command": "npx motion-ai@14.2.0",
+  "scope": "project",
+  "agent": "Cursor",
+  "licence": "MIT",
+  "repository": "https://github.com/motiondivision/ai-kit",
+  "author": "Matt Perry",
+  "installed": "2026-11-23",
+  "servers": {
+    "motion": "https://mcp.motion.dev",
+    "motion-plus": "https://mcp.motion.dev/plus"
+  },
+  "motion_plus_signed_in": false,
+  "modified": false
+}

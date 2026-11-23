@@ -20,6 +20,8 @@
 
 The validator rejects unknown JSON fields, including any attempt to add a tool list to the engagement file. That is a schema control, not a complete access-control system. Production permissions belong in the client’s systems.
 
+The Motion servers are listed in `.cursor/mcp.json`. No key is stored. A call to `https://mcp.motion.dev` or `https://mcp.motion.dev/plus` leaves this machine, so client records and secrets stay out of that call. Motion+ is not signed in.
+
 ## Actions that always need a person
 
 Live messages, financial commitments, deletions, permission changes, production deploys and consequential security remediation. Approval covers the payload that was shown. A changed payload needs a new approval.

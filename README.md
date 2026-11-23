@@ -17,7 +17,7 @@ npm test
 node tools/validate-engagement.mjs engagements/example-synthetic/engagement.json
 ```
 
-Node.js 20 or newer is enough. There are no packages to install.
+Node.js 20 or newer is enough for the desk itself. Motion AI Kit is already copied into `.cursor`. Re-run it from a terminal with `npx motion-ai@14.2.0` if you want to upgrade that copy. The command is interactive.
 
 ## What belongs here
 
@@ -29,6 +29,7 @@ Node.js 20 or newer is enough. There are no packages to install.
 | `templates/` | Blueprint and test-plan shells. |
 | `docs/` | Method, evidence, controls and the unslop boundary. |
 | `integrations/unslop` | Pinned design skill. Not a runtime and not Claude Code. |
+| `.cursor/skills/motion/` | Motion AI Kit 14.2.0, for animation only. |
 | `workspace/index.html` | Local desk. No accounts and no remote calls. |
 
 ## Service pathways
@@ -51,4 +52,4 @@ Label claims `Verified`, `Client-provided`, `Assumed`, `Estimated`, `Projected` 
 
 ## Licence and credit
 
-Westbound’s own workspace files are its operating material. The unslop skill is included unchanged as a git submodule under [CC BY 4.0](integrations/unslop/LICENSE). Credit Damir Sokolovsky ([@heydamir](https://github.com/heydamir)) and [heydamir/unslop](https://github.com/heydamir/unslop). See [ATTRIBUTION.md](ATTRIBUTION.md).
+Westbound’s own workspace files are its operating material. The unslop skill is included unchanged as a git submodule under [CC BY 4.0](integrations/unslop/LICENSE). Credit Damir Sokolovsky ([@heydamir](https://github.com/heydamir)) and [heydamir/unslop](https://github.com/heydamir/unslop). Motion AI Kit is included under the MIT licence. Credit Matt Perry and [motion.dev](https://motion.dev). See [ATTRIBUTION.md](ATTRIBUTION.md).

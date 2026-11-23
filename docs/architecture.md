@@ -4,7 +4,7 @@
 
 The first workflow is this desk: intake, a deterministic readiness check, one architect prompt, and a human decision. That is a Quick-Win for Westbound’s own delivery method. It is not a client build and it does not authorise client work.
 
-A process note alone would not keep evidence, approvals and tests in one place. A multi-agent system would add roles this desk does not need. unslop improves a screen after one exists. It does not discover a business workflow.
+A process note alone would not keep evidence, approvals and tests in one place. A multi-agent system would add roles this desk does not need. unslop improves a screen after one exists. Motion animates that screen when movement explains something. Neither discovers a business workflow.
 
 ## System of record
 
@@ -33,6 +33,9 @@ Record
     →
 Screen craft, only if a screen exists
   Pinned unslop skill, credited, after the content is true
+    →
+Animation, only if something must move
+  Motion skill. Motion+ stays unsigned until a person signs in.
 ```
 
 ## Components
@@ -43,6 +46,7 @@ Screen craft, only if a screen exists
 | Validator | Deterministic program | Accept, stop or ask | A readiness report on standard output | Westbound operator |
 | Lead architect prompt | One bounded AI step | Blueprint or provisional outline | A document for review | Named approver accepts it |
 | unslop skill | Pinned design skill | Interface craft on an existing screen | No business claim and no production change | Person who asked for the screen |
+| Motion skill | Installed animation skill | Motion and CSS animation on that screen | No business claim and no production change | Person who asked for the animation |
 | Approver | Person | Consequential decisions | The only authority for a live action | Named in the engagement |
 
 ## Operating steps
@@ -55,6 +59,7 @@ Screen craft, only if a screen exists
 | 4. Blueprint | Architect | Ready file and allowed sources | `templates/blueprint.md` completed | Local file | Any unsupported claim is removed or labelled |
 | 5. Approval | Named approver | Blueprint and, later, any exact payload | Written decision | The client’s own channel | No approval, no live action |
 | 6. Screen, if any | Designer skill plus a person | An existing screen whose words are already true | A design pass | The screen’s own codebase | unslop does not run while claims are unverified |
+| 7. Animate, if needed | Motion skill plus a person | A screen whose content is already accepted | An animation pass | Local skill, and `https://mcp.motion.dev` when connected | Stop if the server is absent. Do not invent a Motion+ grade |
 
 ## Limits
 
