@@ -34,6 +34,21 @@ These files were copied by `npx motion-ai@14.2.0` and left unmodified:
 
 The MIT licence requires the copyright and permission notice to stay with the work. Do not present the skill as Westbound’s own writing.
 
+## Red Hat Design System
+
+`integrations/red-hat-design-system` is an unmodified git submodule of <https://github.com/RedHat-UX/red-hat-design-system>.
+
+| Item | Record |
+| --- | --- |
+| Work | Red Hat Design System |
+| Copyright | Copyright 2022 Red Hat, Inc. |
+| Licence | MIT, in `LICENCE.md` inside the submodule |
+| Pinned commit | `5c2e8bdabf5bc0a718b033b83a4d387c9c53f28d` |
+
+The nested `docs/ai-guidelines` directory is itself a submodule of <https://github.com/project-felt/ai-guidelines>, pinned at `3e53486f83eba02fdecdb67390d1c4704bda5817`. Copyright 2026 project-felt. MIT.
+
+Keep both copyright notices with any substantial copy. Westbound is not Red Hat and is not project-felt.
+
 ## Westbound workspace
 
 The remaining files were written for this desk. They are not part of unslop or Motion, and they do not change either licence.

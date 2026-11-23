@@ -22,6 +22,8 @@ The validator rejects unknown JSON fields, including any attempt to add a tool l
 
 The Motion servers are listed in `.cursor/mcp.json`. No key is stored. A call to `https://mcp.motion.dev` or `https://mcp.motion.dev/plus` leaves this machine, so client records and secrets stay out of that call. Motion+ is not signed in.
 
+The Red Hat Design System checkout is local and unmodified. Do not commit client material into it, and do not open an upstream issue that contains client data.
+
 ## Actions that always need a person
 
 Live messages, financial commitments, deletions, permission changes, production deploys and consequential security remediation. Approval covers the payload that was shown. A changed payload needs a new approval.

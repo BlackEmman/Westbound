@@ -1,3 +1,6 @@
 [submodule "integrations/unslop"]
 	path = integrations/unslop
 	url = https://github.com/heydamir/unslop.git
+[submodule "integrations/red-hat-design-system"]
+	path = integrations/red-hat-design-system
+	url = https://github.com/RedHat-UX/red-hat-design-system.git

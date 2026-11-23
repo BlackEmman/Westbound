@@ -15,4 +15,5 @@ alwaysApply: true
 - Do not commit client data or secrets to this public repository.
 - Use `integrations/unslop` only for interface craft, unchanged and credited. Do not add Claude Code as a dependency.
 - Use the Motion skill only when something must animate. It does not approve a live action, and Motion+ is not signed in.
+- Use `integrations/red-hat-design-system` only when the engagement adopts it. Do not present Westbound as Red Hat.
 - Do not report a test as run unless it has actually been executed.

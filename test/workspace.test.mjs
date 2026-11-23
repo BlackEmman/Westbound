@@ -67,6 +67,9 @@ test("WB-T17 the desk does not invent clients, greetings or unchecked claims", a
   assert.match(html, /https:\/\/github.com\/heydamir\/unslop/);
   assert.match(html, /motion-ai@14\.2\.0/);
   assert.match(html, /https:\/\/mcp\.motion\.dev/);
+  assert.match(html, /5c2e8bdabf5bc0a718b033b83a4d387c9c53f28d/);
+  assert.match(html, /https:\/\/ux\.redhat\.com/);
+  assert.match(html, /not Westbound/);
 });
 
 test("WB-T18 the unslop submodule stays on the reviewed commit", async () => {
@@ -92,4 +95,25 @@ test("WB-T19 Motion AI Kit is installed for Cursor without a secret", async () =
   assert.match(skill, /^---\nname: motion/);
   assert.match(architect, /implementation_authorised/);
   await assert.rejects(readFile(join(workspaceRoot, ".claude/skills/motion/SKILL.md")));
+});
+
+test("WB-T20 the Red Hat Design System pin matches the checkout", async () => {
+  const root = join(workspaceRoot, "integrations/red-hat-design-system");
+  const pin = JSON.parse(await readFile(join(workspaceRoot, "integrations/red-hat-design-system.pin.json"), "utf8"));
+  const gitmodules = await readFile(join(workspaceRoot, ".gitmodules"), "utf8");
+  const licence = await readFile(join(root, "LICENCE.md"), "utf8");
+  const pkg = JSON.parse(await readFile(join(root, "package.json"), "utf8"));
+  const head = await run("git", ["-C", root, "rev-parse", "HEAD"]);
+  const nested = await run("git", ["-C", join(root, "docs/ai-guidelines"), "rev-parse", "HEAD"]);
+  const status = await run("git", ["-C", root, "status", "--porcelain"]);
+  assert.equal(head.stdout.trim(), pin.commit);
+  assert.equal(nested.stdout.trim(), pin.nested.commit);
+  assert.equal(pin.modified, false);
+  assert.equal(pin.version, "5.0.0");
+  assert.equal(pkg.name, "@rhds/elements");
+  assert.equal(pkg.version, pin.version);
+  assert.match(licence, /Copyright 2022 Red Hat, Inc\./);
+  assert.match(gitmodules, /https:\/\/github\.com\/RedHat-UX\/red-hat-design-system\.git/);
+  assert.doesNotMatch(gitmodules, /x-access-token|ghp_|github_pat_/);
+  assert.equal(status.stdout.trim(), "");
 });

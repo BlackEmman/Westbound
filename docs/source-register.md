@@ -17,6 +17,10 @@ Review date for the public pages below: 22 November 2026, Europe/Dublin.
 | That commit is dated 15 November 2026, 00:55 Europe/Dublin, converted from 05:55 at offset +05:00. | Verified | Git commit timestamp on the pinned revision. |
 | `motion-ai` 14.2.0 is the current npm release. Its installer copies a Motion skill and can configure hosted MCP servers. The package licence is MIT. Author: Matt Perry. | Verified | https://www.npmjs.com/package/motion-ai and https://github.com/motiondivision/ai-kit, reviewed 23 November 2026 |
 | In this repository the installer was run for Cursor at project scope. `.cursor/mcp.json` contains `https://mcp.motion.dev` and `https://mcp.motion.dev/plus`, with no key. Motion+ was not signed in, and neither server was called. | Verified | Local install log and `.cursor/mcp.json` on 23 November 2026 |
+| RHDS is described as Red Hat’s open source design system for branded digital experiences. The same page directs product work to PatternFly. | Verified | https://ux.redhat.com, reviewed 23 November 2026 |
+| The design-system repository is public, MIT licensed, and pinned at `5c2e8bdabf5bc0a718b033b83a4d387c9c53f28d`. That commit is dated 19 November 2026, 20:20 Europe/Dublin. `@rhds/elements` is version 5.0.0 there. | Verified | https://github.com/RedHat-UX/red-hat-design-system and the local checkout |
+| GitHub reported that repository’s size as 1,120,298 KB. | Verified | GitHub repository metadata on 23 November 2026 |
+| The nested `docs/ai-guidelines` checkout is `3e53486f83eba02fdecdb67390d1c4704bda5817`, MIT, copyright 2026 project-felt. Its `CLAUDE.md` says it converts a Red Hat design deck into markdown. | Verified | The nested checkout on 23 November 2026 |
 
 ## Do not treat as evidence
 

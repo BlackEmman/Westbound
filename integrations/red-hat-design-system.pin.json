@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/RedHat-UX/red-hat-design-system.git",
+  "commit": "5c2e8bdabf5bc0a718b033b83a4d387c9c53f28d",
+  "package": "@rhds/elements",
+  "version": "5.0.0",
+  "licence": "MIT",
+  "copyright": "Copyright 2022 Red Hat, Inc.",
+  "docs": "https://ux.redhat.com",
+  "reviewed": "2026-11-23",
+  "local_clone_depth": 1,
+  "modified": false,
+  "nested": {
+    "path": "docs/ai-guidelines",
+    "repository": "https://github.com/project-felt/ai-guidelines.git",
+    "commit": "3e53486f83eba02fdecdb67390d1c4704bda5817",
+    "licence": "MIT",
+    "copyright": "Copyright (c) 2026 project-felt"
+  }
+}

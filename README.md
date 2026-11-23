@@ -27,8 +27,9 @@ Node.js 20 or newer is enough for the desk itself. Motion AI Kit is already copi
 | `tools/validate-engagement.mjs` | Deterministic readiness check. A prompt cannot override it. |
 | `prompts/lead-architect.md` | Copy-ready prompt for the one architect role. |
 | `templates/` | Blueprint and test-plan shells. |
-| `docs/` | Method, evidence, controls and the unslop boundary. |
+| `docs/` | Method, evidence, controls and the skill boundaries. |
 | `integrations/unslop` | Pinned design skill. Not a runtime and not Claude Code. |
+| `integrations/red-hat-design-system` | Pinned Red Hat Design System. Not Westbound’s brand. |
 | `.cursor/skills/motion/` | Motion AI Kit 14.2.0, for animation only. |
 | `workspace/index.html` | Local desk. No accounts and no remote calls. |
 
@@ -52,4 +53,4 @@ Label claims `Verified`, `Client-provided`, `Assumed`, `Estimated`, `Projected` 
 
 ## Licence and credit
 
-Westbound’s own workspace files are its operating material. The unslop skill is included unchanged as a git submodule under [CC BY 4.0](integrations/unslop/LICENSE). Credit Damir Sokolovsky ([@heydamir](https://github.com/heydamir)) and [heydamir/unslop](https://github.com/heydamir/unslop). Motion AI Kit is included under the MIT licence. Credit Matt Perry and [motion.dev](https://motion.dev). See [ATTRIBUTION.md](ATTRIBUTION.md).
+Westbound’s own workspace files are its operating material. The unslop skill is included unchanged as a git submodule under [CC BY 4.0](integrations/unslop/LICENSE). Credit Damir Sokolovsky ([@heydamir](https://github.com/heydamir)) and [heydamir/unslop](https://github.com/heydamir/unslop). Motion AI Kit is included under the MIT licence. Credit Matt Perry and [motion.dev](https://motion.dev). The Red Hat Design System is included unchanged under the MIT licence. Copyright 2022 Red Hat, Inc. See [ATTRIBUTION.md](ATTRIBUTION.md).
