@@ -38,8 +38,10 @@ async function textFiles(directory, found = []) {
     const fullPath = join(directory, entry.name);
     const rel = relative(workspaceRoot, fullPath);
     if (rel.startsWith(join(".cursor", "skills", "motion")) || rel === join(".cursor", "agents", "motion-reviewer.md") || rel === join(".cursor", "rules", "motion.mdc")) continue;
+    if (rel === join("workspace", "src", "components", "MicroSlats.jsx") || rel === join("workspace", "src", "Field.jsx")) continue;
+    if (rel === join("workspace", "src", "components", "LICENSE.md")) continue;
     if (entry.isDirectory()) await textFiles(fullPath, found);
-    else if (/\.(md|html|mjs|json|mdc)$/.test(entry.name) && entry.name !== "workspace.test.mjs") found.push(fullPath);
+    else if (/\.(md|html|mjs|json|mdc|jsx)$/.test(entry.name) && entry.name !== "workspace.test.mjs") found.push(fullPath);
   }
   return found;
 }
@@ -59,8 +61,10 @@ test("WB-T16 original prose keeps the house spelling", async () => {
 });
 
 test("WB-T17 the desk does not invent clients, greetings or unchecked claims", async () => {
-  const html = stripStyle(await readFile(join(workspaceRoot, "workspace/index.html"), "utf8"));
-  assert.doesNotMatch(html, /Good morning|Emma Collins|Murray|supercharge|AI-powered|!/);
+  const html = await readFile(join(workspaceRoot, "workspace/src/Desk.jsx"), "utf8");
+  const markup = html.slice(html.indexOf("return ("));
+  const visible = [...markup.matchAll(/>([^<{]+)</g)].map((match) => match[1]).join("\n");
+  assert.doesNotMatch(visible, /Good morning|Emma Collins|Murray|supercharge|AI-powered|!/);
   assert.match(html, /Not legal advice/);
   assert.match(html, /Damir Sokolovsky/);
   assert.match(html, /620163eedb3529d9cd23a3994ed8d287d06f760d/);
@@ -70,6 +74,8 @@ test("WB-T17 the desk does not invent clients, greetings or unchecked claims", a
   assert.match(html, /5c2e8bdabf5bc0a718b033b83a4d387c9c53f28d/);
   assert.match(html, /https:\/\/ux\.redhat\.com/);
   assert.match(html, /not Westbound/);
+  assert.match(html, /Micro Slats/);
+  assert.match(html, /David Haz/);
 });
 
 test("WB-T18 the unslop submodule stays on the reviewed commit", async () => {
@@ -116,4 +122,18 @@ test("WB-T20 the Red Hat Design System pin matches the checkout", async () => {
   assert.match(gitmodules, /https:\/\/github\.com\/RedHat-UX\/red-hat-design-system\.git/);
   assert.doesNotMatch(gitmodules, /x-access-token|ghp_|github_pat_/);
   assert.equal(status.stdout.trim(), "");
+});
+
+test("WB-T21 Micro Slats stays the supplied component and uses the Westbound field", async () => {
+  const pkg = JSON.parse(await readFile(join(workspaceRoot, "package.json"), "utf8"));
+  const component = await readFile(join(workspaceRoot, "workspace/src/components/MicroSlats.jsx"), "utf8");
+  const field = await readFile(join(workspaceRoot, "workspace/src/Field.jsx"), "utf8");
+  const licence = await readFile(join(workspaceRoot, "workspace/src/components/LICENSE.md"), "utf8");
+  assert.equal(pkg.dependencies.ogl, "1.0.11");
+  assert.match(component, /from 'ogl'/);
+  assert.match(component, /import '\.\/MicroSlats\.css'/);
+  assert.match(component, /PIXEL_BUDGET = 4\.5e6/);
+  assert.match(licence, /Copyright \(c\) 2026 David Haz/);
+  assert.match(field, /#24dfbf/);
+  assert.doesNotMatch(field, /#A855F7/);
 });

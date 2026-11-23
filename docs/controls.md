@@ -24,6 +24,8 @@ The Motion servers are listed in `.cursor/mcp.json`. No key is stored. A call to
 
 The Red Hat Design System checkout is local and unmodified. Do not commit client material into it, and do not open an upstream issue that contains client data.
 
+The desk view runs on this machine. Micro Slats draws with local WebGL. It does not send the pointer, the page or a client record to a server.
+
 ## Actions that always need a person
 
 Live messages, financial commitments, deletions, permission changes, production deploys and consequential security remediation. Approval covers the payload that was shown. A changed payload needs a new approval.

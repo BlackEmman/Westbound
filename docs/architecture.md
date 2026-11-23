@@ -71,6 +71,7 @@ Animation, only if something must move
 - Manual fallback: complete `templates/blueprint.md` by hand from the engagement file.
 - Rollback of this repository is a git revert. Rollback of a client action must be written in that engagement before the action is approved.
 - Duplicate engagement identifiers fail validation so a repeated file cannot be treated as a second engagement.
+- The desk surface is a local React view. Its Micro Slats field is decorative. It does not validate an engagement or approve a live action.
 
 ## Later, not in this build
 

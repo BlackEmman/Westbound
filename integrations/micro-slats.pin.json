@@ -1,0 +1,17 @@
+{
+  "name": "MicroSlats",
+  "variant": "JavaScript + CSS",
+  "registry": "https://reactbits.dev/r/MicroSlats-JS-CSS.json",
+  "docs": "https://reactbits.dev/backgrounds/micro-slats",
+  "author": "David Haz",
+  "licence": "MIT + Commons Clause",
+  "copyright": "Copyright (c) 2026 David Haz",
+  "dependency": {
+    "package": "ogl",
+    "version": "1.0.11",
+    "licence": "Unlicense"
+  },
+  "component": "workspace/src/components/MicroSlats.jsx",
+  "modified": false,
+  "reviewed": "2026-11-23"
+}

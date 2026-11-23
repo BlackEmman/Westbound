@@ -49,6 +49,21 @@ The nested `docs/ai-guidelines` directory is itself a submodule of <https://gith
 
 Keep both copyright notices with any substantial copy. Westbound is not Red Hat and is not project-felt.
 
+## Micro Slats
+
+`workspace/src/components/MicroSlats.jsx` and `MicroSlats.css` are the JavaScript and CSS variant of Micro Slats from [React Bits](https://reactbits.dev/backgrounds/micro-slats). The component source is unchanged. Westbound sets the props in `workspace/src/Field.jsx`.
+
+| Item | Record |
+| --- | --- |
+| Work | Micro Slats |
+| Author | David Haz |
+| Licence | MIT plus Commons Clause, in [workspace/src/components/LICENSE.md](workspace/src/components/LICENSE.md) |
+| Registry | `MicroSlats-JS-CSS` at <https://reactbits.dev/r/MicroSlats-JS-CSS.json> |
+| Dependency | `ogl@1.0.11`, Unlicense, <https://github.com/oframe/ogl> |
+| Reviewed | 23 November 2026 |
+
+The licence allows this copy as part of an application. It does not allow selling or redistributing the component on its own. Keep the copyright notice with the component.
+
 ## Westbound workspace
 
-The remaining files were written for this desk. They are not part of unslop or Motion, and they do not change either licence.
+The remaining files were written for this desk. They are not part of unslop, Motion, the Red Hat Design System or React Bits, and they do not change those licences.

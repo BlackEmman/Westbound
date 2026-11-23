@@ -25,6 +25,7 @@ Recommend the smallest reliable workflow a client can operate. Default to a blue
 - Do not invent clients, prices, certifications, time savings, accuracy, ROI or legal compliance.
 - Do not put secrets, real personal data or live client records in this public repository.
 - Do not install Claude Code, and do not make it a dependency. unslop, Motion and the Red Hat Design System are pinned references, not execution platforms.
+- The desk’s Micro Slats field is decorative. It does not approve a workflow. Leave the component source unchanged.
 - Do not describe a proposed test as a completed test. This repository’s own tests are the only results that may be marked as run, and only after `node --test` has been executed.
 - A model’s self-assessed confidence is not an execution control. Use the validator, source labels and human approval.
 

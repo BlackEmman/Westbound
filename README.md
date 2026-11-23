@@ -8,16 +8,18 @@ The public website remains the source for public company claims: [westboundaiire
 
 ## Start here
 
-Open [workspace/index.html](workspace/index.html) in a browser for the desk. Read [AGENTS.md](AGENTS.md) before an agent edits this repository.
+Run the desk, then read [AGENTS.md](AGENTS.md) before an agent edits this repository.
 
 ```bash
 git clone --recurse-submodules https://github.com/BlackEmman/Westbound.git
 cd Westbound
+npm install
 npm test
+npm run desk
 node tools/validate-engagement.mjs engagements/example-synthetic/engagement.json
 ```
 
-Node.js 20 or newer is enough for the desk itself. Motion AI Kit is already copied into `.cursor`. Re-run it from a terminal with `npx motion-ai@14.2.0` if you want to upgrade that copy. The command is interactive.
+`npm run desk` serves the desk at `http://127.0.0.1:5173`. Node.js 20 or newer is enough for the validator. The desk view also needs the packages in `package.json`. Motion AI Kit is already copied into `.cursor`. Re-run it from a terminal with `npx motion-ai@14.2.0` if you want to upgrade that copy. The command is interactive.
 
 ## What belongs here
 
@@ -31,7 +33,7 @@ Node.js 20 or newer is enough for the desk itself. Motion AI Kit is already copi
 | `integrations/unslop` | Pinned design skill. Not a runtime and not Claude Code. |
 | `integrations/red-hat-design-system` | Pinned Red Hat Design System. Not Westbound’s brand. |
 | `.cursor/skills/motion/` | Motion AI Kit 14.2.0, for animation only. |
-| `workspace/index.html` | Local desk. No accounts and no remote calls. |
+| `workspace/` | Local desk. React view, no accounts and no remote calls. |
 
 ## Service pathways
 
@@ -53,4 +55,4 @@ Label claims `Verified`, `Client-provided`, `Assumed`, `Estimated`, `Projected` 
 
 ## Licence and credit
 
-Westbound’s own workspace files are its operating material. The unslop skill is included unchanged as a git submodule under [CC BY 4.0](integrations/unslop/LICENSE). Credit Damir Sokolovsky ([@heydamir](https://github.com/heydamir)) and [heydamir/unslop](https://github.com/heydamir/unslop). Motion AI Kit is included under the MIT licence. Credit Matt Perry and [motion.dev](https://motion.dev). The Red Hat Design System is included unchanged under the MIT licence. Copyright 2022 Red Hat, Inc. See [ATTRIBUTION.md](ATTRIBUTION.md).
+Westbound’s own workspace files are its operating material. The unslop skill is included unchanged as a git submodule under [CC BY 4.0](integrations/unslop/LICENSE). Credit Damir Sokolovsky ([@heydamir](https://github.com/heydamir)) and [heydamir/unslop](https://github.com/heydamir/unslop). Motion AI Kit is included under the MIT licence. Credit Matt Perry and [motion.dev](https://motion.dev). The Red Hat Design System is included unchanged under the MIT licence. Copyright 2022 Red Hat, Inc. Micro Slats is included as part of this desk under the MIT plus Commons Clause licence. Copyright 2026 David Haz. See [ATTRIBUTION.md](ATTRIBUTION.md).
