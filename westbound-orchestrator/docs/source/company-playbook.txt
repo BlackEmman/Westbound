@@ -1,0 +1,299 @@
+WESTBOUND AI COMPANY PLAYBOOK
+=============================
+
+Draft v1, built from westboundaiireland.com (27 Nov 2026).
+[Inferred] = my interpretation of the site.
+[Confirm] = gap for you to fill in.
+
+
+1. BUSINESS IDEA IN ONE PAGE
+----------------------------
+
+What it is: Westbound AI is a remote-delivery consultancy that turns one repetitive operational or security process at a time into a practical, human-supervised AI automation, then hands it over so the client's team runs it themselves.
+
+Core thesis: Most small and mid-sized organisations do not need a large AI platform. They need one specific process fixed, with clear controls, documentation and training, and without long-term dependency on an agency.
+
+Positioning line (from the site): Nationwide automation. Human-led. Built for ownership.
+
+Markets: UK, USA and Australia, delivered remotely and "nationwide".
+
+Two-engine model:
+  1. Business automation for service businesses (enquiries, scheduling, intake, follow-ups).
+  2. Cybersecurity and engineering workflows for security leaders and technical teams (triage, investigation, remediation, detection).
+
+[Inferred] Economic model: A low-friction entry offer (Opportunity Audit), a fixed-scope build (Quick-Win), then a recurring retainer (Managed AI Ops). This is a classic land-and-expand ladder.
+
+
+2. MISSION, PROMISE AND PRINCIPLES
+----------------------------------
+
+Mission [Inferred]: Give people back their best hours by removing repetitive work, without removing human judgement.
+
+Brand promise: Reduce busy work. Move faster. Keep control.
+
+Operating principles (all drawn from site language):
+  - Human-led by design. AI prepares, humans decide and review exceptions.
+  - Practical, not platform. No black box, no unnecessary tool sprawl.
+  - Fit the existing stack. Usually no need to replace current systems.
+  - Ownership over dependency. Documentation, training and handover are part of every build.
+  - Honest measurement. Success criteria are agreed upfront, and outcomes are labelled measured, estimated or projected. No invented results.
+  - Security-minded by default. Privacy, access, retention and data flows are considered at design time.
+  - No legal overreach. Westbound AI gives implementation support, not legal advice or compliance certification.
+
+
+3. CORE SERVICE OFFERINGS
+-------------------------
+
+3.1 The service ladder
+
+01 DISCOVER - Opportunity Audit
+  Purpose: Find where automation saves time and adds control.
+  Deliverables: Workflow discovery, bottleneck analysis, data and system mapping, risk and privacy review, prioritised roadmap, recommended Quick-Win.
+
+02 IMPLEMENT - Quick-Win Build
+  Purpose: Deliver one high-value automation fast.
+  Deliverables: Scope and success criteria, workflow and integration design, AI-assisted build, testing, documentation and controls, team handover and training.
+
+03 EVOLVE - Managed AI Ops
+  Purpose: Keep automations healthy and improving.
+  Deliverables: Performance reviews, prompt and process tuning, exception handling, change management, operational reporting, security and privacy review support.
+
+Speed claim: Quick-Win targets roughly 2 weeks to live, where scope, access, data and decisions allow. Always keep that qualifier.
+
+3.2 Business automation catalogue
+  - Lead and enquiry handling
+  - Booking and scheduling
+  - Customer follow-ups
+  - Client onboarding
+  - Document and form intake
+  - Internal knowledge assistance (limited to approved organisational knowledge)
+  - Quotes and proposals (first drafts for team review)
+  - Case and request triage
+  - Customer communications
+  - Reporting and summaries
+
+3.3 Cybersecurity and engineering catalogue
+  - CISO strategy: priorities into plans, reporting and measurable actions
+  - Application security: vulnerability triage, remediation guidance, secure design reviews, developer workflows
+  - Cloud security: configuration review, control mapping, findings prioritisation, remediation tracking
+  - Detection engineering: detection content, investigation guidance, tuning, playbook consistency
+  - Secure mobile development: secure design, threat modelling, testing workflows, remediation guidance
+  - Also referenced in the FAQ: SOC workflows and practical security operations
+
+Guardrail statement: AI supports security professionals. It doesn't replace accountability, review or sound engineering judgement.
+
+
+4. VALUE PROPOSITIONS
+---------------------
+
+4.1 Master value proposition
+Westbound AI replaces your team's repetitive, error-prone work with a small, well-controlled AI workflow that you own, understand and can run without us.
+
+4.2 Proposition by pillar
+  - Time back: Less admin, fewer manual handoffs. Proof: hours saved per week.
+  - Responsiveness: Fewer missed or slow-answered enquiries. Proof: enquiry response time.
+  - Consistency: Follow-ups and communications that actually happen. Proof: completed follow-ups.
+  - Control: Human review points, defined ownership, documented limits. Proof: human-led workflow model.
+  - Independence: Documentation and training so no agency lock-in. Proof: handover is step 4 of every project.
+  - Security credibility: Privacy-conscious design from day one. Proof: security and privacy section, vendor and data-flow review.
+  - Simplicity: One problem solved, no oversized platform. Proof: "Practical systems. Not another platform."
+
+4.3 Differentiators
+  1. Dual expertise. Cybersecurity, IT delivery, workflow design and applied AI in one team.
+  2. Ownership model. Explicitly anti-dependency, which is unusual in the AI agency space.
+  3. Honest outcomes. Distinguishes measured, estimated and projected results.
+  4. Narrow, fast starting point. One workflow, about two weeks.
+  5. Multi-market remote delivery across UK, USA and Australia.
+
+
+5. CUSTOMER PAIN POINTS WE SOLVE
+--------------------------------
+
+Service businesses:
+  - Enquiries left waiting, so missed opportunities
+  - Admin that never ends (scheduling, reminders, follow-ups)
+  - Information scattered everywhere, with manual intake and data entry
+  - Too much manual triage
+
+Security and engineering teams:
+  - Alert noise
+  - Inconsistent triage
+  - Repetitive investigations
+  - Manual configuration checks
+  - Playbooks that are hard to keep current
+
+
+6. TARGET VERTICALS AND BUYER PERSONAS
+--------------------------------------
+
+6.1 Segment A: Service businesses
+Verticals named: professional services, consulting firms, accounting support, trades and field services, customer-facing teams.
+Typical buyers [Inferred]: owners, managing partners, practice or operations managers.
+Trigger events [Inferred]: growing enquiry volume, missed leads, onboarding delays, admin overload, a staff member lost to repetitive work.
+Lead offer: Opportunity Audit, then a Quick-Win on enquiry handling, scheduling or intake.
+
+6.2 Segment B: Security and engineering teams
+Personas named: CISOs and security managers, AppSec and cloud security, SOC and detection engineering, CTOs, COOs and engineering leaders.
+Trigger events [Inferred]: alert fatigue, backlog of findings, audit or board reporting pressure, stretched headcount.
+Lead offer: Opportunity Audit scoped to one security workflow (for example vulnerability triage), then Managed AI Ops for continuous tuning.
+
+6.3 Geography
+UK, USA and Australia, remote-first. On-site work is agreed during scoping. The UK appears to be the home market, since the site specifically references UK GDPR. [Confirm] the legal entity, base location and any Ireland connection, because the domain name suggests one but the site does not mention it.
+
+
+7. BRAND VOICE AND TONE
+-----------------------
+
+7.1 Voice attributes
+  - Practical: Plain language, concrete workflows, "the specific process costing you time". Avoid buzzwords, hype, "revolutionary".
+  - Calm and assured: Short declarative lines, confident but not boastful. Avoid overpromising and fear-based selling.
+  - Human-first: Emphasis on people, teams, control, ownership. Avoid language implying AI replaces staff.
+  - Transparent: Qualifiers stated openly ("where scope allows", "not legal advice"). Avoid absolute guarantees.
+  - Security-literate: Precise on controls, data flows, accountability. Avoid jargon dumps for non-technical buyers.
+
+7.2 Signature copy patterns observed
+  - Short fragment triplets: Reduce busy work. Move faster. Keep control.
+  - Negation to set position: No black box. No unnecessary tool sprawl.
+  - Process rhythm: Scoped. Built. Tested. Handed over.
+  - Ownership motif: Your workflow. Your systems. Your control.
+  - Spelling: British English (organisation, prioritised, enquiries). Keep this across all markets for consistency unless a US-only asset is requested.
+
+7.3 Tone by audience
+  - Service businesses: warm, plain, benefit-led. Lead with time saved and fewer dropped balls.
+  - Security teams: more technical, evidence-minded. Lead with triage quality, control mapping and accountability.
+
+
+8. DELIVERY PLAYBOOK
+--------------------
+
+8.1 Four-step delivery model
+  1. Scope. Understand goals, workflow, systems, data, constraints and success criteria.
+  2. Build. Design around the client's existing way of working and avoid unnecessary complexity.
+  3. Test. Cover normal and edge cases, failures, permissions, human review points and handoffs.
+  4. Handover. Documentation, operating guidance, training and day-to-day ownership transfer.
+
+8.2 Opportunity Audit checklist
+  [ ] Map the current workflow end to end
+  [ ] Identify repetition, friction and delay
+  [ ] Inventory systems, data and integrations
+  [ ] Note privacy, security and access constraints
+  [ ] Define human versus AI responsibilities
+  [ ] Score and prioritise opportunities
+  [ ] Recommend one Quick-Win with success criteria
+
+8.3 Quick-Win readiness gates (protects the 2-week target)
+  - Scope is a single, focused workflow
+  - System access and credentials available
+  - Data available and usable
+  - Decision-maker on the client side named
+  - Success metric agreed and baseline captured
+
+If any gate fails, say so upfront and reset the timeline. Do not quietly stretch the promise.
+
+8.4 Definition of done (handover pack)
+  - Workflow documentation and diagram
+  - Documented controls and known limitations
+  - Human review and escalation points
+  - Operating guide and troubleshooting notes
+  - Recorded or live team training
+  - Success metrics baseline and reporting method
+
+8.5 Managed AI Ops cadence [Inferred]
+  - Monthly performance review against agreed metrics
+  - Exception and failure log review
+  - Prompt and process improvement backlog
+  - Change control for any workflow modification
+  - Periodic security and privacy review support
+
+
+9. TRUST, PRIVACY AND RISK POLICY
+---------------------------------
+
+Principles on the site: data minimisation, clear ownership and accountability, human review for decisions and exceptions, access and permissions reviewed before deployment, documented behaviour and limitations, testing before handover, vendor and data-flow review.
+
+Mandatory disclaimers to keep on all client-facing material:
+  - Westbound AI provides practical implementation support, not legal advice or a certification of regulatory compliance.
+  - Clients remain responsible for their legal, regulatory and operational decisions.
+  - Data protection considerations reference UK GDPR where applicable, and the relevant requirements in each market. No compliance guarantee is given in any jurisdiction.
+
+Do not:
+  - Publish invented ROI numbers or testimonials
+  - Promise compliance outcomes
+  - Present AI output as a final decision without human review
+  - Ingest personal or confidential data into demos (the on-site Workflow Advisor already warns users of this)
+
+
+10. GO-TO-MARKET PLAYBOOK
+-------------------------
+
+10.1 Funnel on the current site
+  1. Awareness: SEO-style positioning ("AI automation UK USA Australia") and outreach
+  2. Engagement: the interactive Workflow Advisor, which turns a described challenge into an instant AI workflow suggestion
+  3. Conversion: the contact form with a preferred-next-step selector (Opportunity Audit, Quick-Win Build, Managed AI Ops, General enquiry)
+  4. Primary CTA everywhere: Book Your Opportunity Audit
+
+10.2 Recommended sales motion [Inferred]
+  1. Inbound enquiry or outbound message, then a 20 to 30 minute discovery call
+  2. Opportunity Audit (paid or credited against a Quick-Win, [Confirm] pricing policy)
+  3. Quick-Win Build with a signed scope and success criteria
+  4. Handover, results review, then a Managed AI Ops proposal
+
+10.3 Message hierarchy
+  - Headline: Your team's best hours shouldn't go to busy work.
+  - Sub-message: Practical AI automation you can own, built around your existing systems.
+  - Proof points: About 2 weeks to a Quick-Win, human review built in, documentation-first handover.
+  - Risk reducer: No replacement of your systems, no lock-in, no inflated claims.
+  - CTA: Book your Opportunity Audit.
+
+10.4 Channel ideas [Inferred]
+  - LinkedIn (the site lists it as "coming soon"), especially for the security segment
+  - Partnerships with MSPs, accountancy networks and trade associations
+  - Short case-style posts once real, measured results exist
+  - Webinars on "AI triage for SOC and AppSec teams" and "AI for enquiry handling in professional services"
+
+
+11. SUCCESS METRICS AND KPIs
+----------------------------
+
+Client-facing outcome metrics (from the site):
+  - Time: Hours saved each week
+  - Responsiveness: Enquiry response time
+  - Consistency: Completed follow-ups
+  - Operations: Triage and resolution time
+
+Rule: always label results as measured, estimated or projected.
+
+Internal business KPIs [Inferred]:
+  - Audit-to-Quick-Win conversion rate
+  - Quick-Win on-time delivery rate (against the 2-week target)
+  - Quick-Win-to-Managed-AI-Ops conversion rate
+  - Client retention and monthly recurring revenue
+  - Workflow Advisor to enquiry conversion rate
+
+
+12. GAPS AND RECOMMENDED NEXT STEPS
+-----------------------------------
+
+What the site does not yet say [Confirm]:
+  - Pricing or package ranges
+  - Case studies, testimonials or named clients
+  - Founder or team bios (the About section is referenced in navigation but has no visible content)
+  - Real contact details (the site says "to be confirmed")
+  - Legal entity, registered location and any Ireland connection
+  - Preferred AI and automation tooling stack
+  - Service level terms for Managed AI Ops
+
+Recommended next 30 days:
+  1. Publish contact details and a LinkedIn page.
+  2. Add an About section with named experts and credentials, since trust is central to this offer.
+  3. Create two or three anonymised, honestly labelled sample workflows, one per segment.
+  4. Define pricing structure for the three-rung ladder.
+  5. Build a one-page Opportunity Audit sample report.
+  6. Decide on a primary beachhead (one segment, one market) before spreading across three countries.
+  7. Add jurisdiction-specific privacy notes for USA and Australia to match the UK GDPR reference.
+
+
+APPENDIX: SOURCE NOTES
+----------------------
+
+All factual statements about offerings, audiences, tone, process and disclaimers come directly from the homepage of westboundaiireland.com. Only the homepage was available to read, so subpages (Privacy, Cookies, Terms) were not reviewed. Sections or lines marked [Inferred] are strategic suggestions, not statements the company has published.
